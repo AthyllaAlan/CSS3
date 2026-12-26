@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca</title>
+
+    <style>
+        .livros {
+            display: flex;
+            gap: 20px;
+        }
+
+        .livro {
+            width: 100%;
+            max-width: 400px;
+            box-sizing: border-box;
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .livros {
+                flex-direction: column;
+            }
+
+            .livro {
+                background-color: lightgreen;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Minha Biblioteca</h1>
+
+    <div class="livros">
+        <div class="livro">
+            <h2>Livro de Aventura</h2>
+            <p>Uma história cheia de aventuras.</p>
+        </div>
+
+        <div class="livro">
+            <h2>Livro de Mistério</h2>
+            <p>Uma história cheia de mistérios.</p>
+        </div>
+
+        <div class="livro">
+            <h2>Livro de Ficção Científica</h2>
+            <p>Uma história sobre viagens espaciais.</p>
+        </div>
+    </div>
+</body>
+</html>
