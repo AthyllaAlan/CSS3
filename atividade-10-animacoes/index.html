@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animações CSS3</title>
+    <style>
+        @keyframes mudarCor{
+            from{
+                background-color:darkseagreen;    
+            }
+            to {
+                background-color: orange;
+            }
+        }
+        .aviso{
+            animation-name: mudarCor;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+    </style>
+</head>
+<body>
+   <h1>Painel de Avisos</h1> 
+
+<div class="aviso">
+    <p>Bem-vindo ao nosso site!</p>
+</div>
+
+</body>
+</html>
