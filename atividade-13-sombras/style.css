@@ -1,0 +1,9 @@
+.caixa{
+    background-color:lightcoral;
+    padding: 20px;
+    box-shadow: 5px 5px 10px gray;
+}
+
+h1{
+    text-shadow: 4px 4px 8px gray;
+}
