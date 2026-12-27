@@ -1,0 +1,14 @@
+.caixa{
+    background-color:lightblue;
+    padding: 20px;
+    position: relative;
+    
+}
+
+.etiqueta{
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: orange;
+    padding: 5px;
+}
