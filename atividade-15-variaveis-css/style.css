@@ -1,0 +1,12 @@
+:root{
+    --cor-principal: purple;
+    --cor-secundaria: green; 
+}
+
+h1 {
+    color: var(--cor-principal);
+}
+
+h2 {
+    color: var(--cor-secundaria);
+}
