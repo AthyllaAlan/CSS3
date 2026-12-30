@@ -1,0 +1,8 @@
+.lista{
+    list-style-type: circle;
+    list-style-position: outside;
+}
+
+li{
+    border: 1px solid black;
+}
