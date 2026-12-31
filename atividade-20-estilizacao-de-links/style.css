@@ -1,0 +1,9 @@
+a:hover{
+    color:greenyellow;
+    text-decoration: underline;
+}
+
+a{
+    color:red;
+    text-decoration: none;
+}
